@@ -20,3 +20,6 @@ body{font-size:15px}.main{padding-top:58px;padding-bottom:48px}h1{font-size:46px
 .modal-backdrop:has(> .modal){z-index:30}
 /* Preview position is shown alongside annotation count. */
 .preview-stats{display:flex;gap:18px}.preview-stats>div{min-width:74px}.preview-position strong{color:#6258dc}
+.box-layer.is-editable{pointer-events:auto;cursor:default}.box-layer.is-editable .bbox{cursor:move}.box-layer.is-editable .bbox.is-editing{box-shadow:0 0 0 2px #fff,0 0 0 4px #665ce9}.bbox-resize{position:absolute;right:-7px;bottom:-7px;width:14px;height:14px;border:2px solid #fff;background:#665ce9;border-radius:50%;padding:0;cursor:nwse-resize}.annotation-edit-note{margin-right:auto;line-height:16px}
+.preview-actions .secondary-btn:disabled{opacity:.45;cursor:not-allowed}
+.empty-deleted-btn{height:35px}
